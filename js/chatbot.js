@@ -1,10 +1,10 @@
 // Chatbot Elements
 const chatButton = document.getElementById('chat-toggle'); // Floating button
-const chatWindow = document.getElementById('chatbot-container'); // Poori window
+const chatWindow = document.getElementById('chatbot-container'); // Chat window.
 const closeChat = document.getElementById('close-chat'); // Close button
 const chatInput = document.querySelector('.chatbot-input input'); // Input field
 const sendBtn = document.querySelector('.chatbot-input button'); // Send icon
-const chatBody = document.querySelector('.chatbot-body'); // Body jahan message dikhenge
+const chatBody = document.querySelector('.chatbot-body'); // Conversation messages.
 
 // 1. Open/Close Logic
 if (chatButton) {
@@ -33,10 +33,11 @@ function appendMessage(text, className) {
 async function fetchAIResponse(userMessage, loadingDiv) {
     try {
         const WORKER_URL = "https://linuxwallah-ai-backend.shailesh-github.workers.dev";
+        const MODEL = "gpt-6-astra";
         const response = await fetch(WORKER_URL, {
             method: "POST",
             headers: { "Content-Type": "application/json" },
-            body: JSON.stringify({ message: userMessage })
+            body: JSON.stringify({ message: userMessage, model: MODEL })
         });
         const data = await response.json();
         if (!response.ok) throw new Error(data.error || "Error");
@@ -45,7 +46,7 @@ async function fetchAIResponse(userMessage, loadingDiv) {
         appendMessage(data.reply, 'bot-msg');
     } catch (error) {
         if (loadingDiv) loadingDiv.remove();
-        appendMessage("Error: Could not reach AI.", 'bot-msg');
+        appendMessage("I couldn't connect just now. Please try again.", 'bot-msg');
     }
 }
 

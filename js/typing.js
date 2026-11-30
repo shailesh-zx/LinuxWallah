@@ -21,14 +21,13 @@ document.addEventListener("DOMContentLoaded", () => {
         const cyberStartIndex = fullText.indexOf("LinuxWallah");
 
         if (cyberStartIndex !== -1 && charIdx > cyberStartIndex) {
-            let normalPart = fullText.substring(0, cyberStartIndex);
-            let coloredPartSoFar = fullText.substring(cyberStartIndex, charIdx);
-
-            typingDisplay.innerHTML =
-                normalPart +
-                `<span style="color: #2196F3 !important;">${coloredPartSoFar}</span>`;
+            const normalPart = document.createTextNode(fullText.substring(0, cyberStartIndex));
+            const brandPart = document.createElement('span');
+            brandPart.className = 'typing-brand';
+            brandPart.textContent = fullText.substring(cyberStartIndex, charIdx);
+            typingDisplay.replaceChildren(normalPart, brandPart);
         } else {
-            typingDisplay.innerHTML = currentStr;
+            typingDisplay.textContent = currentStr;
         }
 
         let speed = deleting ? 40 : 80;
