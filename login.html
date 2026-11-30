@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Login & Signup</title>
+    <title>Sign in or register | LinuxWallah</title>
+    <link rel="icon" href="assets/shield-logo.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <style>
         /* Import Google Font */
@@ -23,13 +24,13 @@
         .form-group input::placeholder { color: #9ca3af; }
         .form-group input:focus { border-color: #0860bb; }
         
-        /* 🔥 NEW CSS FOR PASSWORD EYE ICON */
+        /* Password visibility control */
         .password-wrapper { position: relative; width: 100%; margin-bottom: 15px; }
         .password-wrapper input { margin-bottom: 0; padding-right: 40px; } /* Right padding so text doesn't touch icon */
-        .toggle-icon { position: absolute; right: 15px; top: 50%; transform: translateY(-50%); cursor: pointer; color: #9ca3af; font-size: 16px; transition: color 0.3s; }
+        .toggle-icon { position: absolute; border: 0; padding: 4px; background: transparent; right: 15px; top: 50%; transform: translateY(-50%); cursor: pointer; color: #9ca3af; font-size: 16px; transition: color 0.3s; }
         .toggle-icon:hover { color: #0860bb; }
 
-        .forgot-pass { text-align: left; color: #0860bb; font-size: 14px; text-decoration: none; margin-top: -5px; margin-bottom: 20px; display: inline-block; cursor: pointer; }
+        .forgot-pass { width: fit-content; padding: 0; border: 0; background: transparent; text-align: left; color: #0860bb; font: inherit; font-size: 14px; text-decoration: none; margin-top: -5px; margin-bottom: 20px; display: inline-block; cursor: pointer; }
         .forgot-pass:hover { text-decoration: underline; }
         .submit-btn { width: 100%; padding: 12px; background: #00448a; color: #ffffff; border: none; border-radius: 8px; font-size: 16px; font-weight: 500; cursor: pointer; transition: background 0.3s; }
         .submit-btn:hover { background: #00366d; }
@@ -44,8 +45,8 @@
         .google i { color: #db4437; }
         .github i { color: #333; }
         .bottom-text { text-align: center; font-size: 14px; color: #333; }
-        .bottom-text a { color: #0860bb; text-decoration: none; font-weight: 500; cursor: pointer; }
-        .bottom-text a:hover { text-decoration: underline; }
+        .bottom-text button { padding: 0; border: 0; background: transparent; color: #0860bb; font: inherit; font-weight: 500; cursor: pointer; }
+        .bottom-text button:hover, .bottom-text button:focus-visible { text-decoration: underline; }
         .hidden { display: none; }
         @media (max-width: 480px) {
             .container { padding: 30px 20px; }
@@ -62,19 +63,19 @@
         
         <div class="toggle-box">
             <button type="button" class="toggle-btn active" id="login-toggle" onclick="showLogin()">Login</button>
-            <button type="button" class="toggle-btn" id="signup-toggle" onclick="showSignup()">Signup</button>
+            <button type="button" class="toggle-btn" id="signup-toggle" onclick="showSignup()">Sign up</button>
         </div>
 
         <div id="login-form">
             <form class="form-group">
-                <input type="email" id="login-email" placeholder="Email Address" required>
+                <input type="email" id="login-email" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
                 
                 <div class="password-wrapper">
-                    <input type="password" id="login-password" placeholder="Password" required>
-                    <i class="fa-solid fa-eye-slash toggle-icon" onclick="togglePasswordVisibility('login-password', this)"></i>
+                    <input type="password" id="login-password" placeholder="Password" aria-label="Password" autocomplete="current-password" required>
+                    <button type="button" class="toggle-icon" aria-label="Show password" onclick="togglePasswordVisibility('login-password', this)"><i class="fa-solid fa-eye-slash" aria-hidden="true"></i></button>
                 </div>
 
-                <a href="javascript:void(0)" class="forgot-pass" onclick="forgotPassword()">Forgot password?</a>
+                <button type="button" class="forgot-pass" onclick="forgotPassword()">Forgot password?</button>
                 <button type="submit" class="submit-btn">Login</button>
             </form>
 
@@ -85,25 +86,25 @@
                 <a href="https://linuxwallah-auth.shailesh-github.workers.dev/auth/github" class="social-btn github"><i class="fa-brands fa-github"></i> GitHub</a>
             </div>
 
-            <p class="bottom-text">Not a member? <a onclick="showSignup()">Signup now</a></p>
+            <p class="bottom-text">New here? <button type="button" onclick="showSignup()">Create an account</button></p>
         </div>
 
         <div id="signup-form" class="hidden">
             <form class="form-group">
-                <input type="text" id="signup-username" placeholder="Username" required>
-                <input type="email" id="signup-email" placeholder="Email Address" required>
+                <input type="text" id="signup-username" placeholder="Username" aria-label="Username" autocomplete="username" required>
+                <input type="email" id="signup-email" placeholder="Email address" aria-label="Email address" autocomplete="email" required>
                 
                 <div class="password-wrapper">
-                    <input type="password" id="signup-password" placeholder="Password" required>
-                    <i class="fa-solid fa-eye-slash toggle-icon" onclick="togglePasswordVisibility('signup-password', this)"></i>
+                    <input type="password" id="signup-password" placeholder="Password" aria-label="Password" autocomplete="new-password" required>
+                    <button type="button" class="toggle-icon" aria-label="Show password" onclick="togglePasswordVisibility('signup-password', this)"><i class="fa-solid fa-eye-slash" aria-hidden="true"></i></button>
                 </div>
 
                 <div class="password-wrapper">
-                    <input type="password" id="signup-confirm" placeholder="Confirm password" required>
-                    <i class="fa-solid fa-eye-slash toggle-icon" onclick="togglePasswordVisibility('signup-confirm', this)"></i>
+                    <input type="password" id="signup-confirm" placeholder="Confirm password" aria-label="Confirm password" autocomplete="new-password" required>
+                    <button type="button" class="toggle-icon" aria-label="Show password" onclick="togglePasswordVisibility('signup-confirm', this)"><i class="fa-solid fa-eye-slash" aria-hidden="true"></i></button>
                 </div>
 
-                <button type="submit" class="submit-btn">Signup</button>
+                <button type="submit" class="submit-btn">Create account</button>
             </form>
 
             <div class="divider">Or signup with</div>
@@ -113,12 +114,24 @@
                 <a href="https://linuxwallah-auth.shailesh-github.workers.dev/auth/github" class="social-btn github"><i class="fa-brands fa-github"></i> GitHub</a>
             </div>
 
-            <p class="bottom-text">Already a member? <a onclick="showLogin()">Login now</a></p>
+            <p class="bottom-text">Already have an account? <button type="button" onclick="showLogin()">Sign in</button></p>
         </div>
     </div>
 
     <script>
         const WORKER_URL = "https://linuxwallah-auth.shailesh-github.workers.dev";
+        const loginParams = new URLSearchParams(window.location.search);
+        const requestedReturn = loginParams.get("return");
+        if (requestedReturn) {
+            try {
+                const target = new URL(requestedReturn, window.location.origin);
+                if (target.origin === window.location.origin && target.pathname !== "/login.html") {
+                    sessionStorage.setItem("loginReturn", `${target.pathname}${target.search}${target.hash}`);
+                }
+            } catch (_) {
+                // Ignore invalid return destinations.
+            }
+        }
 
         function showLogin() {
             document.getElementById('login-form').classList.remove('hidden');
@@ -138,30 +151,24 @@
 
         function togglePasswordVisibility(inputId, icon) {
             const inputField = document.getElementById(inputId);
+            const iconGlyph = icon.querySelector('i');
             if (inputField.type === "password") {
                 inputField.type = "text";
-                icon.classList.remove("fa-eye-slash");
-                icon.classList.add("fa-eye");
-                icon.style.color = "#0860bb"; 
+                iconGlyph.classList.replace("fa-eye-slash", "fa-eye");
+                icon.setAttribute("aria-label", "Hide password");
+                icon.style.color = "#0860bb";
             } else {
                 inputField.type = "password";
-                icon.classList.remove("fa-eye");
-                icon.classList.add("fa-eye-slash");
-                icon.style.color = "#9ca3af"; 
+                iconGlyph.classList.replace("fa-eye", "fa-eye-slash");
+                icon.setAttribute("aria-label", "Show password");
+                icon.style.color = "#9ca3af";
             }
         }
-
-        const allowedDomains = ["gmail.com", "yahoo.com", "outlook.com", "hotmail.com", "icloud.com"];
 
         function validateEmailInput(emailValue) {
             const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
             if (!emailRegex.test(emailValue)) {
                 alert("Please enter a valid email address!");
-                return false;
-            }
-            const domain = emailValue.split('@')[1].toLowerCase();
-            if (!allowedDomains.includes(domain)) {
-                alert("Temporary or fake emails are not allowed. Please use a valid email address.");
                 return false;
             }
             return true;
@@ -197,7 +204,7 @@
             }
         }
 
-        // 🔥 LOGIN FORM SUBMIT LISTENER (UPDATED) 🔥
+        // Handle login submission.
         document.querySelector('#login-form form').addEventListener('submit', async function(e) {
             e.preventDefault(); 
             const email = document.getElementById('login-email').value; 
@@ -222,8 +229,21 @@
                         // 2. Alert dikhao
                         alert("Login successful! Welcome " + data.user.username);
                         
-                        // 3. Seedha Dashboard par redirect kar do
-                        window.location.href = "dashboard.html"; 
+                        // Return to the page that sent the visitor to login.
+                        const returnTo = new URLSearchParams(window.location.search).get("return");
+                        let destination = "dashboard.html";
+                        if (returnTo) {
+                            try {
+                                const target = new URL(returnTo, window.location.origin);
+                                if (target.origin === window.location.origin) {
+                                    destination = `${target.pathname}${target.search}${target.hash}`;
+                                }
+                            } catch (_) {
+                                // Keep the normal dashboard destination for an invalid return URL.
+                            }
+                        }
+                        sessionStorage.removeItem("loginReturn");
+                        window.location.href = destination;
                     } else {
                         alert("Error: " + data.error);
                     }
@@ -234,7 +254,7 @@
             }
         });
 
-        // 🔥 SIGNUP FORM SUBMIT LISTENER 🔥
+        // Handle account creation.
         document.querySelector('#signup-form form').addEventListener('submit', async function(e) {
             e.preventDefault(); 
             const username = document.getElementById('signup-username').value;

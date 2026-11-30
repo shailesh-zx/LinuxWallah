@@ -3,24 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>LinuxWallah | Secure • Learn • Empower</title>
+    <title>LinuxWallah | Learn Linux, Cybersecurity &amp; AI</title>
     <link rel="icon" href="assets/shield-logo.png">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261128-cmatrix-22">
 
-    <!-- Google Person Schema Markup Start (UPDATED) -->
+    <!-- Person profile metadata -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "Person",
       "name": "Shailesh Zx",
       "url": "https://linuxwallah.in",
-      "jobTitle": "Ethical Hacker, Cyber Security Expert & Developer",
+      "jobTitle": "Vibe Coder, Ethical Hacking & Data Science",
       "email": "shailesh.github@gmail.com",
       "telephone": "+919006865950",
       "sameAs": [
@@ -36,7 +35,20 @@
       }
     }
     </script>
-    <!-- Google Person Schema Markup End -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "LinuxWallah",
+      "url": "https://linuxwallah.in/",
+      "description": "Courses and hands-on practice in Linux, cybersecurity, and AI.",
+      "publisher": {
+        "@type": "Person",
+        "name": "Shailesh Zx",
+        "url": "https://linuxwallah.in/"
+      }
+    }
+    </script>
 </head>
 <body>
 
@@ -45,100 +57,83 @@
             <a href="index.html" class="logo">
                 <img src="assets/full-logo.png" alt="LinuxWallah Logo">
             </a>
-            
             <div class="nav-links" id="navLinks">
                 <a href="#home">Home</a>
                 <a href="about.html">About</a>
-                <!-- Updated Contact Link -->
+
                 <a href="contact.html">Contact</a>
             </div>
 
             <div class="nav-right">
-                <div class="search-box">
-                    <i class="fas fa-search"></i>
-                    <input type="text" placeholder="Search...">
-                </div>
                 <a href="login.html" class="btn login-btn">Login</a>
-                <div class="hamburger" id="hamburger">
-                    <i class="fas fa-bars"></i>
-                </div>
+                <button class="hamburger" id="hamburger" type="button" aria-controls="navLinks" aria-label="Open navigation" aria-expanded="false"><i class="fas fa-bars"></i></button>
             </div>
         </div>
     </nav>
 
     <header id="home" class="hero">
-        <div class="cyber-grid"></div>
+        <div class="hero-orbits" aria-hidden="true">
+            <canvas class="matrix-rain" id="matrix-rain" aria-hidden="true"></canvas>
+            <span class="orbit-ring orbit-ring-one"></span>
+            <span class="orbit-ring orbit-ring-two"></span>
+            <span class="orbit-ring orbit-ring-three"></span>
+            <span class="orbit-ring orbit-ring-four"></span>
+            <span class="orbit-ring orbit-ring-five"></span>
+            <span class="orbit-ring orbit-ring-six"></span>
+        </div>
         <div class="hero-content">
             <h1 class="typing-container">
                 <span id="typing-text"></span><span class="cursor">|</span>
             </h1>
-            <p style="margin-top: 25px; font-size: 1.1rem; font-family: 'Montserrat', sans-serif; font-weight: 400; color: var(--text-color);">Master Ethical Hacking, AI, and Corporate Skills.</p>
+            <p class="hero-description">Build practical skills in Linux, ethical hacking, and artificial intelligence.</p>
         </div>
+        <a class="course-scroll-cue" href="#courses" aria-label="Scroll down to explore courses">
+            <span>Explore Courses</span>
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+        </a>
     </header>
 
     <section id="courses" class="categories">
         <h2 style="text-align: center; margin-bottom: 40px; color: var(--primary-blue); font-size: 2rem;">Explore Our Courses</h2>
-        <div class="card-grid">
-            
-            <div class="glass-card" onclick="window.location.href='courses/ethical-hacking.html'" style="cursor: pointer;">
-                <i class="fas fa-user-secret icon" style="color: var(--accent-green);"></i>
-                <h3>Ethical Hacking</h3>
-                <ul>
-                    <li>Vulnerability Assessment</li>
-                    <li>Exploitation</li>
-                    <li>Reporting</li>
-                </ul>
-            </div>
 
-            <div class="glass-card" onclick="window.location.href='courses/cyber-security.html'" style="cursor: pointer;">
-                <i class="fas fa-shield-alt icon" style="color: var(--primary-blue);"></i>
-                <h3>Cyber Security</h3>
-                <ul>
-                    <li>Threat Hunting</li>
-                    <li>Malware Analysis</li>
-                </ul>
+        <section class="course-category" id="ethical-hacking" aria-labelledby="ethical-hacking-title">
+            <h3 class="course-category-title" id="ethical-hacking-title">Linux &amp; Cybersecurity</h3>
+            <div class="card-grid">
+                <a class="glass-card course-card course-link" href="course.html?course=linux-installation-setup"><i class="fa-brands fa-linux course-icon" aria-hidden="true"></i><h4>Linux Installation &amp; Setup</h4><ul class="course-keywords"><li>Installation</li><li>Distributions</li><li>Dual Boot</li><li>Virtual Machine</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=linux-basics"><i class="fa-brands fa-linux course-icon" aria-hidden="true"></i><h4>Linux Basics</h4><ul class="course-keywords"><li>Terminal</li><li>Commands</li><li>Filesystem</li><li>Permissions</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=networking"><i class="fa-solid fa-network-wired course-icon" aria-hidden="true"></i><h4>Networking</h4><ul class="course-keywords"><li>TCP/IP</li><li>DNS</li><li>Ports</li><li>Routing</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=network-scanning"><i class="fa-solid fa-magnifying-glass-chart course-icon" aria-hidden="true"></i><h4>Network Scanning</h4><ul class="course-keywords"><li>Host Discovery</li><li>Port Scanning</li><li>Service Detection</li><li>Nmap</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=information-gathering"><i class="fa-solid fa-binoculars course-icon" aria-hidden="true"></i><h4>Information Gathering</h4><ul class="course-keywords"><li>Reconnaissance</li><li>OSINT</li><li>Asset Discovery</li><li>Footprinting</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=system-hacking"><i class="fa-solid fa-shield-halved course-icon" aria-hidden="true"></i><h4>System Hacking</h4><ul class="course-keywords"><li>System Security</li><li>Access Control</li><li>Privilege Concepts</li><li>Hardening</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=password-cracking"><i class="fa-solid fa-key course-icon" aria-hidden="true"></i><h4>Password Cracking</h4><ul class="course-keywords"><li>Password Security</li><li>Hashes</li><li>Hashcat</li><li>John the Ripper</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=wifi-hacking"><i class="fa-solid fa-wifi course-icon" aria-hidden="true"></i><h4>Wi-Fi Hacking</h4><ul class="course-keywords"><li>Wi-Fi Security</li><li>WPA2/WPA3</li><li>Router Security</li><li>Auditing</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=wireless-attack"><i class="fa-solid fa-tower-broadcast course-icon" aria-hidden="true"></i><h4>Wireless Attack</h4><ul class="course-keywords"><li>Wireless Protocols</li><li>Bluetooth</li><li>Radio Security</li><li>Defense</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=social-engineering"><i class="fa-solid fa-user-group course-icon" aria-hidden="true"></i><h4>Social Engineering</h4><ul class="course-keywords"><li>Human Factors</li><li>Awareness</li><li>Threat Recognition</li><li>Prevention</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=phishing"><i class="fa-solid fa-envelope-open-text course-icon" aria-hidden="true"></i><h4>Phishing</h4><ul class="course-keywords"><li>Email Security</li><li>Phishing Detection</li><li>Awareness</li><li>Protection</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=android-hacking"><i class="fa-brands fa-android course-icon" aria-hidden="true"></i><h4>Android Hacking</h4><ul class="course-keywords"><li>Android Security</li><li>App Permissions</li><li>Secure Testing</li><li>Mobile Defense</li></ul></a>
             </div>
+        </section>
 
-            <div class="glass-card" onclick="window.location.href='courses/coding.html'" style="cursor: pointer;">
-                <i class="fas fa-code icon" style="color: #ff9800;"></i>
-                <h3>Coding</h3>
-                <ul>
-                    <li>Python</li>
-                    <li>JavaScript</li>
-                    <li>Bash</li>
-                </ul>
+        <section class="course-category" id="ai" aria-labelledby="ai-title">
+            <h3 class="course-category-title" id="ai-title">AI &amp; Automation</h3>
+            <div class="card-grid">
+                <a class="glass-card course-card course-link" href="course.html?course=llm-installation"><i class="fa-solid fa-microchip course-icon" aria-hidden="true"></i><h4>LLM Installation</h4><ul class="course-keywords"><li>Local LLM</li><li>Model Setup</li><li>Ollama</li><li>Inference</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=prompt-engineering"><i class="fa-solid fa-wand-magic-sparkles course-icon" aria-hidden="true"></i><h4>Prompt Engineering</h4><ul class="course-keywords"><li>Prompt Design</li><li>Context</li><li>Few-Shot</li><li>Structured Output</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=chatbot"><i class="fa-solid fa-comments course-icon" aria-hidden="true"></i><h4>Chatbot</h4><ul class="course-keywords"><li>Conversation Design</li><li>LLM</li><li>Chat UI</li><li>RAG</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=multi-model-system-mcp"><i class="fa-solid fa-diagram-project course-icon" aria-hidden="true"></i><h4>Multi Model System (MCP)</h4><ul class="course-keywords"><li>MCP</li><li>Tools</li><li>Integrations</li><li>Context Sharing</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=ai-agent"><i class="fa-solid fa-robot course-icon" aria-hidden="true"></i><h4>AI Agent</h4><ul class="course-keywords"><li>Tools</li><li>Planning</li><li>Memory</li><li>Agent Workflows</li></ul></a>
+                <a class="glass-card course-card course-link" href="course.html?course=ai-automation"><i class="fa-solid fa-gears course-icon" aria-hidden="true"></i><h4>AI Automation</h4><ul class="course-keywords"><li>Workflow Automation</li><li>Triggers</li><li>Integrations</li><li>No-Code</li></ul></a>
             </div>
+        </section>
 
-            <div class="glass-card" onclick="window.location.href='courses/operating-systems.html'" style="cursor: pointer;">
-                <i class="fas fa-laptop-code icon" style="color: #e91e63;"></i>
-                <h3>Operating Systems</h3>
-                <ul>
-                    <li>Windows</li>
-                    <li>Linux</li>
-                    <li>MacOS</li>
-                </ul>
+        <section class="course-category" id="practice-zone-vps" aria-labelledby="practice-zone-vps-title">
+            <h3 class="course-category-title" id="practice-zone-vps-title">Practice Zone (VPS)</h3>
+            <div class="card-grid">
+                <a class="glass-card course-card practice-option" href="practice-zone.html?mode=windows-vnc"><i class="fa-brands fa-windows course-icon" aria-hidden="true"></i><h4>Windows (VNC)</h4><ul class="course-keywords"><li>Remote Desktop</li><li>VNC Access</li><li>Windows GUI</li><li>Desktop Apps</li></ul></a>
+                <a class="glass-card course-card practice-option" href="practice-zone.html?mode=linux-terminal"><i class="fa-solid fa-terminal course-icon" aria-hidden="true"></i><h4>Linux Terminal</h4><ul class="course-keywords"><li>SSH Access</li><li>Linux CLI</li><li>Shell Commands</li><li>Server Tools</li></ul></a>
+                <a class="glass-card course-card practice-option" href="practice-zone.html?mode=windows-rtx"><i class="fa-brands fa-windows course-icon" aria-hidden="true"></i><h4>Windows (RTX)</h4><ul class="course-keywords"><li>RTX GPU</li><li>GPU Computing</li><li>AI Workloads</li><li>Graphics Tools</li></ul></a>
             </div>
-
-            <div class="glass-card" onclick="window.location.href='courses/excel.html'" style="cursor: pointer;">
-                <i class="fas fa-file-excel icon" style="color: #4caf50;"></i>
-                <h3>Excel</h3>
-                <ul>
-                    <li>Formulas & Functions</li>
-                    <li>Pivot Tables</li>
-                    <li>Dashboards & VBA</li>
-                </ul>
-            </div>
-
-            <div class="glass-card" onclick="window.location.href='courses/artificial-intelligence.html'" style="cursor: pointer;">
-                <i class="fas fa-brain icon" style="color: #9c27b0;"></i>
-                <h3>Artificial Intelligence</h3>
-                <ul>
-                    <li>ChatGPT / Gemini</li>
-                    <li>Local LLM (Ollama)</li>
-                    <li>AI Automation</li>
-                </ul>
-            </div>
-        </div>
+        </section>
     </section>
 
     <footer class="footer">
@@ -148,39 +143,37 @@
                     <img src="assets/shield-logo.png" alt="LinuxWallah Logo" style="width: 28px; vertical-align: middle; margin-right: 8px;">
                     <span style="font-size: 1.5rem; font-weight: 700; color: var(--primary-blue);">LinuxWallah</span>
                 </div>
-                <p>Master Ethical Hacking, AI, and Corporate Skills. Secure your future, learn continuously, and empower yourself.</p>
-                <!-- Updated Footer Social Links -->
+                <p>Courses and hands-on practice in Linux, cybersecurity, and AI.</p>
+
                 <div class="social-links">
-                    <a href="https://wa.me/+919006865950" title="WhatsApp" target="_blank"><i class="fab fa-whatsapp"></i></a>
-                    <a href="https://instagram.com/shailesh.zx" title="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
-                    <a href="https://linkedin.com/in/shailesh-zx" title="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
-                    <a href="https://x.com/ZxShailesh" title="X (Twitter)" target="_blank"><i class="fab fa-x-twitter"></i></a>
+                    <a href="https://wa.me/+919006865950" title="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://instagram.com/shailesh.zx" title="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com/in/shailesh-zx" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/shailesh-zx" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="https://x.com/ZxShailesh" title="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
                 </div>
             </div>
-            
             <div class="footer-col">
                 <h3>Quick Links</h3>
                 <a href="#home"><i class="fas fa-chevron-right" style="font-size: 0.8em; margin-right: 5px;"></i> Home</a>
-                <a href="about.html"><i class="fas fa-chevron-right" style="font-size: 0.8em; margin-right: 5px;"></i> About Us</a>
+                <a href="about.html"><i class="fas fa-chevron-right" style="font-size: 0.8em; margin-right: 5px;"></i> About Shailesh</a>
                 <a href="#courses"><i class="fas fa-chevron-right" style="font-size: 0.8em; margin-right: 5px;"></i> Courses</a>
             </div>
-
             <div class="footer-col">
                 <h3>Top Courses</h3>
-                <a href="courses/ethical-hacking.html"><i class="fas fa-user-secret" style="width: 20px;"></i> Ethical Hacking</a>
-                <a href="courses/cyber-security.html"><i class="fas fa-shield-alt" style="width: 20px;"></i> Cyber Security</a>
-                <a href="courses/artificial-intelligence.html"><i class="fas fa-brain" style="width: 20px;"></i> Artificial Intelligence</a>
-                <a href="courses/excel.html"><i class="fas fa-file-excel" style="width: 20px;"></i> Corporate Excel</a>
+                <a href="#ethical-hacking"><i class="fas fa-user-secret" style="width: 20px;"></i> Linux &amp; Cybersecurity</a>
+                <a href="#ai"><i class="fas fa-brain" style="width: 20px;"></i> AI</a>
+                <a href="#practice-zone-vps"><i class="fas fa-server" style="width: 20px;"></i> Practice Zone (VPS)</a>
             </div>
 
             <div class="footer-col">
                 <h3>Contact Us</h3>
                 <p><i class="fas fa-phone-alt" style="color: var(--primary-blue); width: 20px;"></i> +91 90068 65950</p>
-                <!-- Updated Email Address -->
+
                 <p><i class="fas fa-envelope" style="color: var(--primary-blue); width: 20px;"></i> shailesh.github@gmail.com</p>
             </div>
         </div>
-        
+
         <div class="footer-bottom">
             <p>&copy; 2026 LinuxWallah. All rights reserved.</p>
         </div>
@@ -192,14 +185,14 @@
                 <img src="assets/shield-logo.png" alt="AI" style="width: 24px; height: 24px;">
                 <span style="font-weight: bold;">LinuxWallah AI</span>
             </div>
-            <button id="close-chat" style="background:none; border:none; color:white; font-size:18px; cursor:pointer;"><i class="fas fa-times"></i></button>
+            <button id="close-chat" aria-label="Close chat" style="background:none; border:none; color:white; font-size:18px; cursor:pointer;"><i class="fas fa-times"></i></button>
         </div>
         <div class="chatbot-body">
-            <div class="bot-msg">Hello! Ask LinuxWallah AI anything...</div>
+            <div class="bot-msg">Hi. What can I help you with?</div>
         </div>
         <div class="chatbot-input">
-            <input type="text" placeholder="Type your question...">
-            <button style="background:none; border:none; color:var(--primary-blue); cursor:pointer; font-size:18px;"><i class="fas fa-paper-plane"></i></button>
+            <input type="text" placeholder="Type your question..." aria-label="Your question">
+            <button aria-label="Send message" style="background:none; border:none; color:var(--primary-blue); cursor:pointer; font-size:18px;"><i class="fas fa-paper-plane"></i></button>
         </div>
     </div>
 
@@ -212,11 +205,12 @@
         </button>
     </div>
 
-    <script src="js/typing.js"></script>
+    <script src="js/typing.js?v=20261127-learn-with-linuxwallah"></script>
     <script src="js/theme.js"></script>
     <script src="js/chatbot.js"></script>
     <script src="js/mobile-menu.js"></script>
-    
+    <script src="js/matrix-rain.js?v=20261128-cmatrix-22"></script>
+
     <script src="js/auth-nav.js"></script>
 </body>
 </html>

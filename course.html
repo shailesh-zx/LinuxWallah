@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the step-by-step LinuxWallah course outline.">
+  <title>Course | LinuxWallah</title>
+  <link rel="icon" href="assets/shield-logo.png">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css?v=20261128-cmatrix-22">
+  <style>
+    .course-detail { max-width: 980px; margin: 0 auto; padding: 112px 24px 20px; min-height: 60vh; }
+    .back-link { display: inline-block; color: var(--primary-blue); text-decoration: none; font-weight: 600; margin-bottom: 20px; }
+    .course-overview { padding: clamp(22px, 5vw, 40px); border: 1px solid var(--border-color); border-radius: 20px; background: var(--card-bg); box-shadow: 0 12px 32px rgba(0,0,0,.06); }
+    .course-kicker { color: var(--primary-blue); font-size: .85rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; }
+    .course-overview h1 { margin: 8px 0 20px; font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.15; }
+    .enroll-button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 48px; padding: 12px 24px; border-radius: 10px; color: #fff; background: var(--primary-blue); text-decoration: none; font-weight: 700; box-shadow: 0 6px 18px rgba(33,150,243,.25); transition: transform .2s, background .2s; }
+    .enroll-button:hover { transform: translateY(-2px); background: #1479cf; }
+    .enroll-hint { display: inline-block; margin-left: 12px; font-size: .9rem; opacity: .72; }
+    .course-intro { margin-top: 20px; max-width: 760px; opacity: .82; line-height: 1.7; }
+    .syllabus-section { margin-top: 32px; }
+    .syllabus-title { margin: 0 0 16px; font-size: 1.5rem; }
+    .course-steps { display: grid; gap: 12px; list-style: none; padding: 0; }
+    .course-step { display: flex; align-items: flex-start; gap: 16px; padding: 18px 20px; border: 1px solid var(--border-color); background: var(--bg-color); border-radius: 14px; }
+    .step-number { flex: 0 0 42px; height: 42px; display: grid; place-items: center; border-radius: 12px; color: white; background: var(--primary-blue); font-weight: 700; }
+    .course-step h3 { font-size: 1rem; margin: 2px 0 6px; color: var(--primary-blue); }
+    .course-step p { line-height: 1.6; opacity: .85; }
+    .course-link { color: inherit; text-decoration: none; }
+    .course-link:focus-visible { outline: 3px solid var(--primary-blue); outline-offset: 4px; }
+    @media(max-width:600px) { .course-detail { padding:100px 16px 16px; } .course-step { gap:12px; padding:15px; } .enroll-hint { display:block; margin:10px 0 0; } }
+  </style>
+</head>
+<body>
+  <nav class="navbar"><div class="nav-container">
+    <a href="index.html" class="logo"><img src="assets/full-logo.png" alt="LinuxWallah Logo"></a>
+    <div class="nav-links" id="navLinks"><a href="index.html#home">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <div class="nav-right"><a href="login.html" class="btn login-btn">Login</a><button class="hamburger" id="hamburger" type="button" aria-controls="navLinks" aria-label="Open navigation" aria-expanded="false"><i class="fas fa-bars"></i></button></div>
+  </div></nav>
+  <main class="course-detail">
+    <a class="back-link" href="index.html#courses"><i class="fas fa-arrow-left"></i> All courses</a>
+    <section class="course-overview">
+      <p class="course-kicker" id="course-category">Course</p>
+      <h1 id="course-title">Loading course…</h1>
+      <a class="enroll-button" id="enroll-button" href="login.html"><i class="fas fa-user-plus" aria-hidden="true"></i> Enroll Now</a>
+      <span class="enroll-hint">Sign in or create an account to continue.</span>
+      <p class="course-intro" id="course-intro"></p>
+    </section>
+    <section class="syllabus-section" aria-labelledby="syllabus-title">
+      <h2 class="syllabus-title" id="syllabus-title">Course outline</h2>
+      <ol class="course-steps" id="course-steps"></ol>
+    </section>
+  </main>
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">
+                    <img src="assets/shield-logo.png" alt="LinuxWallah Logo" style="width: 28px; vertical-align: middle; margin-right: 8px;">
+                    <span style="font-size: 1.5rem; font-weight: 700; color: var(--primary-blue);">LinuxWallah</span>
+                </div>
+                <p>Courses and hands-on practice in Linux, cybersecurity, and AI.</p>
+                
+                <div class="social-links">
+                    <a href="https://wa.me/+919006865950" title="WhatsApp" target="_blank" rel="noopener noreferrer"><i class="fab fa-whatsapp"></i></a>
+                    <a href="https://instagram.com/shailesh.zx" title="Instagram" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com/in/shailesh-zx" title="LinkedIn" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/shailesh-zx" title="GitHub" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i></a>
+                    <a href="https://x.com/ZxShailesh" title="X (Twitter)" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="index.html#home"><i class="fas fa-chevron-right" style="font-size: 0.8em; margin-right: 5px;"></i> Home</a>
+                <a href="about.html"><i class="fas fa-chevron-right" style="font-size: 0.8em; margin-right: 5px;"></i> About Shailesh</a>
+                <a href="index.html#courses"><i class="fas fa-chevron-right" style="font-size: 0.8em; margin-right: 5px;"></i> Courses</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>Top Courses</h3>
+                <a href="index.html#ethical-hacking"><i class="fas fa-user-secret" style="width: 20px;"></i> Ethical Hacking</a>
+                <a href="index.html#ai"><i class="fas fa-brain" style="width: 20px;"></i> AI</a>
+                <a href="index.html#practice-zone-vps"><i class="fas fa-server" style="width: 20px;"></i> Practice Zone (VPS)</a>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p><i class="fas fa-phone-alt" style="color: var(--primary-blue); width: 20px;"></i> +91 90068 65950</p>
+                
+                <p><i class="fas fa-envelope" style="color: var(--primary-blue); width: 20px;"></i> shailesh.github@gmail.com</p>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 LinuxWallah. All rights reserved.</p>
+        </div>
+    </footer>
+  <div class="chatbot-container" id="chatbot-container"><div class="chatbot-header"><div style="display:flex;align-items:center;gap:8px"><img src="assets/shield-logo.png" alt="" style="width:24px;height:24px"><span style="font-weight:bold">LinuxWallah AI</span></div><button id="close-chat" aria-label="Close chat" style="background:none;border:none;color:white;font-size:18px;cursor:pointer"><i class="fas fa-times"></i></button></div><div class="chatbot-body"><div class="bot-msg">Hi. What can I help you with?</div></div><div class="chatbot-input"><input type="text" placeholder="Type your question..." aria-label="Your question"><button aria-label="Send message" style="background:none;border:none;color:var(--primary-blue);cursor:pointer;font-size:18px"><i class="fas fa-paper-plane"></i></button></div></div>
+  <div class="floating-controls"><button id="theme-toggle" class="theme-btn" title="Toggle Dark/Light Mode" aria-label="Toggle dark mode"><i class="fas fa-moon"></i></button><button id="chat-toggle" class="chat-btn" title="Open AI Chat" aria-label="Open AI chat"><img src="assets/shield-logo.png" alt=""></button></div>
+  <script src="js/courses.js"></script><script src="js/theme.js"></script><script src="js/chatbot.js"></script><script src="js/mobile-menu.js"></script><script src="js/auth-nav.js"></script>
+</body></html>

@@ -38,9 +38,8 @@
         try {
             const user = JSON.parse(userData);
             
-            // Clean fallback logic (Ab "undefined" string nahi aayegi)
-            const finalName = user.username ? user.username : "LinuxWallah Student";
-            const finalEmail = user.email ? user.email : "No Email Provided";
+            const finalName = user.username || "LinuxWallah Student";
+            const finalEmail = user.email || "";
 
             document.getElementById("dash-name").innerText = finalName;
             document.getElementById("dash-email").innerText = finalEmail;
