@@ -1,13 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <!-- Home Page -->
   <url>
     <loc>https://linuxwallah.in/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
-  
-  <!-- Main Pages -->
   <url>
     <loc>https://linuxwallah.in/about.html</loc>
     <changefreq>monthly</changefreq>
@@ -15,12 +12,26 @@
   </url>
   <url>
     <loc>https://linuxwallah.in/contact.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <changefreq>yearly</changefreq>
+    <priority>0.6</priority>
   </url>
-  <url>
-    <loc>https://linuxwallah.in/login.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
+  <!-- Course detail pages are rendered from the course query parameter. -->
+  <url><loc>https://linuxwallah.in/course.html?course=linux-installation-setup</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=linux-basics</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=networking</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=network-scanning</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=information-gathering</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=system-hacking</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=password-cracking</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=wifi-hacking</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=wireless-attack</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=social-engineering</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=phishing</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=android-hacking</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=llm-installation</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=prompt-engineering</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=chatbot</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=multi-model-system-mcp</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=ai-agent</loc></url>
+  <url><loc>https://linuxwallah.in/course.html?course=ai-automation</loc></url>
 </urlset>
